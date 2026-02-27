@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>LeafyMHA – Redirecting...</title>
+<meta http-equiv="refresh" content="5;url=https://leafymha3243.base44.app"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--g1:#1a3a2a;--g2:#2d6a4f;--g3:#52b788;--c1:#f4f0e6;--c2:#e8e2d4}
+body{min-height:100vh;display:flex;align-items:center;justify-content:center;background:var(--c1);font-family:'DM Sans',sans-serif;overflow:hidden}
+body::before{content:'';position:fixed;top:-120px;left:-120px;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,#c7f0d8,transparent 70%);opacity:.6;pointer-events:none}
+body::after{content:'';position:fixed;bottom:-100px;right:-100px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,#a3d9b8,transparent 70%);opacity:.5;pointer-events:none}
+.card{background:#fff;border-radius:28px;padding:56px 64px;max-width:520px;width:90%;text-align:center;box-shadow:0 8px 48px rgba(26,58,42,.1),0 2px 8px rgba(26,58,42,.06);position:relative;animation:up .7s ease both}
+@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+.logo-wrap{margin-bottom:28px;animation:up .7s .15s ease both}
+.logo-wrap img{height:72px;object-fit:contain;mix-blend-mode:multiply}
+h1{font-family:'Playfair Display',serif;font-size:2rem;color:var(--g1);margin-bottom:8px;animation:up .7s .25s ease both}
+.tagline{font-size:.95rem;color:#6b8a78;font-weight:300;margin-bottom:36px;animation:up .7s .32s ease both}
+.chip{display:inline-flex;align-items:center;gap:10px;background:var(--c1);border:1.5px solid var(--c2);border-radius:50px;padding:10px 20px;font-size:.82rem;color:var(--g2);font-weight:500;margin-bottom:40px;animation:up .7s .38s ease both}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--g3);flex-shrink:0;animation:pulse 1.5s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.7)}}
+.ring{position:relative;display:inline-flex;align-items:center;justify-content:center;margin-bottom:28px;animation:up .7s .44s ease both}
+.ring svg{transform:rotate(-90deg)}
+.track{fill:none;stroke:var(--c2);stroke-width:5}
+.fill{fill:none;stroke:var(--g3);stroke-width:5;stroke-linecap:round;stroke-dasharray:283;stroke-dashoffset:283;animation:cd 5s linear forwards}
+@keyframes cd{to{stroke-dashoffset:0}}
+.num{position:absolute;font-family:'Playfair Display',serif;font-size:2rem;color:var(--g1)}
+.msg{font-size:.88rem;color:#8aab97;animation:up .7s .5s ease both}
+.msg a{color:var(--g2);font-weight:500;text-decoration:underline;text-underline-offset:3px}
+.leaf{position:absolute;opacity:.12;pointer-events:none;font-size:3.5rem}
+.tl{top:-18px;left:24px;transform:rotate(-30deg)}
+.br{bottom:-14px;right:20px;font-size:3rem;transform:rotate(150deg)}
+</style>
+</head>
+<body>
+<div class="card">
+  <span class="leaf tl">🌿</span>
+  <span class="leaf br">🌿</span>
+  <div class="logo-wrap">
+    <img src="https://raw.githubusercontent.com/TechnoSwas/LeafyMHA/refs/heads/main/Screenshot_2026-02-26_164832-removebg-preview.png" alt="LeafyMHA"/>
+  </div>
+  <h1>LeafyMHA</h1>
+  <p class="tagline">You are being redirected</p>
+  <div class="chip"><span class="dot"></span>https://leafymha3243.base44.app</div>
+  <div class="ring">
+    <svg width="100" height="100" viewBox="0 0 100 100">
+      <circle class="track" cx="50" cy="50" r="45"/>
+      <circle class="fill" cx="50" cy="50" r="45"/>
+    </svg>
+    <span class="num" id="n">5</span>
+  </div>
+  <p class="msg">Didn't redirect? <a href="https://leafymha3243.base44.app">Click here</a></p>
+</div>
+<script>
+let n=5;const el=document.getElementById('n');
+const t=setInterval(()=>{el.textContent=--n;if(n<=0){clearInterval(t);location.href='https://leafymha3243.base44.app'}},1000);
+</script>
+</body>
+</html>
